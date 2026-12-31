@@ -3,7 +3,8 @@
   "setTitle": "アパートの中庭",
   "icon": "data/assets/icons/Apartment_courtyard-01.png",
   "descriptionShort": "",
-  "descriptionFull": "点線に沿って縦横に線を引く。",
+  "descriptionFull": "点線に沿って線を引く。",
+  "descriptionFullCleared": "点線に沿って線を引く。\nどの領域の面積もちょうど3マスになる。\n黒四角は十字路になる。黒四角以外に十字路はない。\n領域の中央にあたるマス同士が縦横に隣接してはならない。",
   "pdfUrl": "data/assets/pdf/21_アパートの中庭.pdf",
   "puzzles": [
     {
